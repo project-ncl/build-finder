@@ -30,7 +30,7 @@ import org.infinispan.protostream.annotations.ProtoField;
  * @param <K> The key type
  * @param <V> The value type
  */
-public class MultiValuedMapProtobufWrapper<K, V> extends HashSetValuedHashMap<K, V> {
+public final class MultiValuedMapProtobufWrapper<K, V> extends HashSetValuedHashMap<K, V> {
     @Serial
     private static final long serialVersionUID = -4929571021288563518L;
 
