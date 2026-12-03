@@ -27,7 +27,7 @@
     <ignoreVersion type="regex">.+[-.][Aa]lpha-?\d+</ignoreVersion>
     <ignoreVersion type="regex">.+[-.][Bb]eta[-.]?\d+</ignoreVersion>
     <ignoreVersion type="regex">.+-M\d+</ignoreVersion>
-    <ignoreVersion type="regex">.+-rc-?\d+</ignoreVersion>
+    <ignoreVersion type="regex">.+-[Rr][Cc]-?\d+</ignoreVersion>
     <ignoreVersion type="regex">.+[-.]redhat-\d+</ignoreVersion>
   </ignoreVersions>
   <rules>
